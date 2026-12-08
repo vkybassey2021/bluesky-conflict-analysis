@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Protect our original and cleaned datasets
+data/raw/
+data/processed/
+
+# Protect sensitive analysis results
+results/
+
+# Protect API login credentials
+.env
+credentials.json
+
+# Ignore the local Python environment
+.venv/
+
+# Ignore temporary Jupyter files
+.ipynb_checkpoints/
