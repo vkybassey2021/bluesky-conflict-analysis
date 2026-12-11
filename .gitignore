@@ -225,7 +225,9 @@ __marimo__/
 
 # Protect our original and cleaned datasets
 data/raw/
-data/processed/
+data/processed/*
+!data/processed/bluesky_cleaned.pkl
+!data/processed/bluesky_cleaned.csv
 
 # Protect sensitive analysis results
 results/
