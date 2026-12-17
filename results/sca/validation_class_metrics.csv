@@ -1,0 +1,11 @@
+,precision,recall,f1-score,support,Model
+negative,0.71,0.592,0.645,120.0,VADER
+neutral,0.583,0.275,0.373,51.0,VADER
+positive,0.326,0.718,0.448,39.0,VADER
+anger,0.4,0.333,0.364,36.0,DistilRoBERTa
+disgust,0.467,0.438,0.452,32.0,DistilRoBERTa
+fear,0.167,0.417,0.238,12.0,DistilRoBERTa
+joy,0.533,0.667,0.593,24.0,DistilRoBERTa
+neutral,0.533,0.235,0.327,68.0,DistilRoBERTa
+sadness,0.5,0.714,0.588,21.0,DistilRoBERTa
+surprise,0.3,0.529,0.383,17.0,DistilRoBERTa

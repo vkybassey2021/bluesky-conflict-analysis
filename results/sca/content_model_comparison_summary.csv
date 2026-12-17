@@ -1,0 +1,3 @@
+Model,Sample Size,Agreement (%),Cohen Kappa,Macro F1,Disagreements
+VADER,210,53.81,0.26,0.489,97
+DistilRoBERTa,210,41.429,0.317,0.421,123
