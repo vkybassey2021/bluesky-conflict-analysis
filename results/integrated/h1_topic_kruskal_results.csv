@@ -1,0 +1,11 @@
+topic,column,H_stat,p_value,epsilon_sq,overall_user_mean_pct,p_fdr,significant_fdr_05
+Humanitarian And Medical Appeals,topic_humanitarian_and_medical_appeals_share,1478.1,2.699679323686396e-265,0.1625,2.46,2.699679323686396e-264,True
+Mutual Aid And Fundraising Campaigns,topic_mutual_aid_and_fundraising_campaigns_share,690.46,8.124140916475561e-105,0.0718,0.13,4.06207045823778e-104,True
+Palestinian Solidarity And Activism,topic_palestinian_solidarity_and_activism_share,391.1,1.1232990384953244e-47,0.0374,18.39,3.7443301283177484e-47,True
+Political Opinions And Public Debate,topic_political_opinions_and_public_debate_share,269.97,1.7427494954419434e-26,0.0235,16.75,4.356873738604858e-26,True
+Israel-Related Political Discussions,topic_israel-related_political_discussions_share,256.71,2.680341992599041e-24,0.0219,25.53,5.360683985198082e-24,True
+Us Politics And Regional Conflict,topic_us_politics_and_regional_conflict_share,204.7,4.103722968806558e-16,0.016,9.51,6.839538281344264e-16,True
+Genocide And Accountability Discourse,topic_genocide_and_accountability_discourse_share,175.97,6.045899671081026e-12,0.0127,10.14,8.636999530115751e-12,True
+Gaza Conflict And Military Reporting,topic_gaza_conflict_and_military_reporting_share,158.88,1.2548023393446814e-09,0.0107,12.66,1.5685029241808517e-09,True
+Free Palestine Slogans And Advocacy,topic_free_palestine_slogans_and_advocacy_share,138.47,4.5917754046172045e-07,0.0083,4.33,5.101972671796894e-07,True
+Trending-Word Notifications,topic_trending-word_notifications_share,53.66,0.8622499268118468,0.0,0.1,0.8622499268118468,False

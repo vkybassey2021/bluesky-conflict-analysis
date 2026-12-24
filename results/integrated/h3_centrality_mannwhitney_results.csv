@@ -1,0 +1,23 @@
+measure,column,hc_mean,other_mean,diff_hc_minus_other,U_stat,p_value,rank_biserial_r,p_fdr,significant_fdr_05,category
+Total Posts,total_posts,11.2018,2.3072,8.8946,8753153.5,0.0,0.6952,0.0,True,Activity / Network
+Degree,degree,11.2346,1.7269,9.5078,9938201.5,0.0,0.9247,0.0,True,Activity / Network
+In Degree,in_degree,5.9247,0.4311,5.4937,8736731.0,0.0,0.692,0.0,True,Activity / Network
+Out Degree,out_degree,5.3099,1.2958,4.0141,7953555.0,1.4679723452025921e-282,0.5403,1.4679723452025921e-282,True,Activity / Network
+Political Opinions And Public Debate,topic_political_opinions_and_public_debate_share,0.1709,0.1667,0.0042,6120525.5,2.8261750361662575e-48,0.2011,7.065437590415643e-48,True,Topic
+Trending-Word Notifications,topic_trending-word_notifications_share,0.0011,0.001,0.0001,5137517.0,1.3398642859748146e-05,0.0082,1.4887380955275717e-05,True,Topic
+Free Palestine Slogans And Advocacy,topic_free_palestine_slogans_and_advocacy_share,0.0412,0.0434,-0.0022,5620374.0,1.0599955552290669e-35,0.1029,1.7666592587151116e-35,True,Topic
+Gaza Conflict And Military Reporting,topic_gaza_conflict_and_military_reporting_share,0.1571,0.1219,0.0352,6315908.5,9.973684682194922e-80,0.2394,9.973684682194922e-79,True,Topic
+Humanitarian And Medical Appeals,topic_humanitarian_and_medical_appeals_share,0.0388,0.0222,0.0167,5497727.0,2.255140544049028e-36,0.0789,4.510281088098056e-36,True,Topic
+Palestinian Solidarity And Activism,topic_palestinian_solidarity_and_activism_share,0.191,0.1826,0.0084,6136142.0,1.8079434574780857e-49,0.2041,6.0264781915936195e-49,True,Topic
+Us Politics And Regional Conflict,topic_us_politics_and_regional_conflict_share,0.081,0.0972,-0.0162,5757629.0,3.8047568022182047e-31,0.1299,5.435366860311721e-31,True,Topic
+Israel-Related Political Discussions,topic_israel-related_political_discussions_share,0.2155,0.2628,-0.0473,5587541.5,9.291823551343678e-11,0.0965,1.1614779439179597e-10,True,Topic
+Genocide And Accountability Discourse,topic_genocide_and_accountability_discourse_share,0.1018,0.101,0.0008,6104084.0,1.0730690566934675e-62,0.1978,5.3653452834673375e-62,True,Topic
+Mutual Aid And Fundraising Campaigns,topic_mutual_aid_and_fundraising_campaigns_share,0.0015,0.0013,0.0003,5104656.0,0.2815919357514748,0.0017,0.2815919357514748,False,Topic
+Anger,emotion_anger_share,0.219,0.2361,-0.0171,5930063.0,2.7032864574718783e-27,0.1617,3.604381943295838e-27,True,Emotion / Sentiment
+Disgust,emotion_disgust_share,0.1914,0.1948,-0.0034,6134693.0,1.601169847704457e-45,0.2018,3.202339695408914e-45,True,Emotion / Sentiment
+Fear,emotion_fear_share,0.124,0.0965,0.0275,6160256.5,2.0911504347991665e-69,0.2068,1.6729203478393332e-68,True,Emotion / Sentiment
+Joy,emotion_joy_share,0.0254,0.0255,-0.0001,5624747.0,1.5212216208978804e-45,0.1019,3.202339695408914e-45,True,Emotion / Sentiment
+Neutral,emotion_neutral_share,0.3571,0.3631,-0.006,5609477.0,5.857281420832752e-10,0.0989,6.694035909523146e-10,True,Emotion / Sentiment
+Sadness,emotion_sadness_share,0.0458,0.037,0.0088,5833709.5,2.857633302049213e-64,0.1428,1.1430533208196852e-63,True,Emotion / Sentiment
+Surprise,emotion_surprise_share,0.0373,0.0471,-0.0098,5678293.5,2.8340190427818472e-39,0.1124,4.5344304684509556e-39,True,Emotion / Sentiment
+Mean Sentiment,mean_sentiment,-0.1023,-0.1032,0.0009,5109412.0,0.9573253539128602,0.0009,0.9573253539128602,False,Emotion / Sentiment
