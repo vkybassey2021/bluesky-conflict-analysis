@@ -1,0 +1,12 @@
+type,measure,column,H_stat,p_value,epsilon_sq,overall_user_mean,p_fdr,significant_fdr_05
+Emotion,Sadness,emotion_sadness_share,325.57,5.6046362414108996e-36,0.0298,0.0382,6.16509986555199e-35,True
+Emotion,Fear,emotion_fear_share,294.3,1.4023989173364635e-30,0.0262,0.1005,7.713194045350549e-30,True
+Emotion,Joy,emotion_joy_share,184.29,4.0383414502585135e-13,0.0136,0.0253,1.1105438988210912e-12,True
+Emotion,Disgust,emotion_disgust_share,150.07,1.7175502103531154e-08,0.0097,0.195,3.148842052314045e-08,True
+Emotion,Neutral,emotion_neutral_share,133.65,1.6955888429547701e-06,0.0078,0.3617,2.6644967532146386e-06,True
+Emotion,Surprise,emotion_surprise_share,121.81,3.528293115423412e-05,0.0064,0.0456,4.8514030337071915e-05,True
+Emotion,Anger,emotion_anger_share,113.37,0.00025993416662429246,0.0054,0.2336,0.0003176973147630241,True
+Sentiment,Positive,sentiment_positive_share,186.37,2.0366101149391608e-13,0.0138,0.3533,7.46757042144359e-13,True
+Sentiment,Mean Sentiment,mean_sentiment,170.93,3.017949486296634e-11,0.0121,-0.1029,6.639488869852595e-11,True
+Sentiment,Neutral,sentiment_neutral_share,109.72,0.0005874255225981677,0.005,0.1673,0.0006461680748579844,True
+Sentiment,Negative,sentiment_negative_share,100.98,0.003624236095773128,0.004,0.4794,0.003624236095773128,True
